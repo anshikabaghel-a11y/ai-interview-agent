@@ -8,8 +8,8 @@ An AI-powered Technical Interview Agent built with Next.js, React, and Tailwind 
 ---
 
 ### 🎥 Project Demo Video
-[![Watch Demo Video](https://drive.google.com/file/d/1BF2zDJXDxEv26qHT0LACPqZqRT6cAaHV/view?usp=drivesdk)]
 
-👉 **[Click Here to Watch Full Project Explanation Video](यहाँ_अपना_गूगल_ड्राइव_का_लिंक_पेस्ट_करें)**
+
+👉 **[Click Here to Watch Full Project Explanation Video](https://drive.google.com/file/d/1BF2zDJXDxEv26qHT0LACPqZqRT6cAaHV/view?usp=drivesdk)**
 
 ---
